@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+
+# PyCharm project settings
+.idea/
+
+# Model files (large)
+*.pt
+
+# Cache / compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
