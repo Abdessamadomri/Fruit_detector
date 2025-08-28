@@ -4,9 +4,6 @@ venv/
 # PyCharm project settings
 .idea/
 
-# Model files (large)
-*.pt
-
 # Cache / compiled files
 __pycache__/
 *.pyc
@@ -15,3 +12,6 @@ __pycache__/
 
 # Logs
 *.log
+
+# Uncomment the next line if you want to ignore model files
+# *.pt
